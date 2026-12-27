@@ -14,5 +14,9 @@
     {
     "script": "modern_jobgarage",
     "version": "1.0.0"
-  }
+  },
+  {
+   "script": "modern_hud",
+   "version": "1.0.0"
+}
 ]
